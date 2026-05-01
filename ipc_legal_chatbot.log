@@ -1,0 +1,3 @@
+2026-04-14 19:12:47,651 - src.data_processing - INFO - Loaded 385 IPC sections, skipped 59 invalid entries.
+2026-04-14 19:12:47,665 - src.rag_pipeline - INFO - Loaded FAISS index from data/ipc_faiss.index and metadata from data/ipc_metadata.json
+2026-04-14 19:13:56,631 - __main__ - ERROR - Failed to initialize RAG components: module 'torch' has no attribute 'get_default_device'
